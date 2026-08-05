@@ -4,9 +4,9 @@
 <p align="left"><img src="https://media.giphy.com/media/26DN2hUeMwRd2P1o4/giphy.gif" width="35"/> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=99999&color=FFFFFF&width=200&height=40&lines=About+me&duration=1" alt="About me" /></p>
 </div>
 
-🖥️ Software Test Engineer & freelance developer. Currently testing financial services software at Skipton Building Society and working on a website that helps tutoring schools prepare students for exams.
+🖥️ Software Test Engineer & freelance developer
 
-🎵 Former music student turned QA engineer, turns out debugging software and debugging a bad mix have more in common than you'd think.
+🎵 Former music student turned Test engineer, turns out debugging software and debugging a bad mix have more in common than you'd think.
 
 🌸 Pronouns: She/Her
 
