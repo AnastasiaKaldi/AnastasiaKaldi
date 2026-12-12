@@ -10,7 +10,7 @@
 
 🌸 Pronouns: She/Her
 
-📀 Hobbies: music production, composition, gaming (Baldur's Gate 3 & Stardew Valley stan), reading (currently: Misery by Stephen King 🔪)
+📀 Hobbies: music production, composition, gaming (Baldur's Gate 3, Elden Ring, Bloodborne), reading
 
 🌍 Languages: English, Greek, Spanish (un poco)
 
